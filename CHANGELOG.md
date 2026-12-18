@@ -1,12 +1,36 @@
 # Changelog
 
-All notable changes to HMV Injector are documented here.
+All notable changes to HoverMods Vault DLL Injector are documented here. This project follows semantic versioning.
+
+## [1.2.3] - 2026-12-18
+
+### Changed
+
+- Updated the application version badge, assembly and Windows file version metadata, and HTTP user agent to 1.2.3.
+
+## [1.2.2] - 2026-10-16
+
+### Added
+
+- a dedicated **Manifest** button that downloads the latest signed manifest from the repository;
+- signature and publisher verification before a downloaded manifest can be saved;
+- atomic manifest saving with a 1 MB response limit and a 15-second timeout.
+
+### Fixed
+
+- empty Windows tooltips caused by light tooltip backgrounds combined with the application's light global text style;
+- tooltips now remain available for disabled target, DLL, and injection buttons.
 
 ## [1.2.1] - 2026-10-07
+
+### Added
 
 - a compact version badge in the title bar;
 - a startup check against the latest public GitHub release tag;
 - a contextual **GitHub** or glowing **UPDATE** shortcut that opens only fixed repository URLs.
+
+### Changed
+
 - successful injection locks DLL selection and repeated injection for the active PID until it exits or the injector restarts.
 
 ## [1.2.0] - 2026-10-07
@@ -14,23 +38,27 @@ All notable changes to HMV Injector are documented here.
 ### Added
 
 - HoverMods Vault branding for the window, taskbar, and executable;
+- an optional visual enhancement with a smooth transition;
 - atomic bulk manifest generation from the Trusted DLLs directory;
 - post-signing verification for every authorized DLL;
-- GitHub documentation
+- GitHub documentation, usage instructions, and a security policy.
 
-## [1.1.1] - 2026-10-06
+### Changed
 
 - **Select EXE** is locked while the target PID is active;
 - manifest entries are sorted and deduplicated deterministically;
 - source and release archives are now separated and cleaned;
 - the optional background is brighter and content panels use balanced translucency;
-- the title-bar logo now uses a dedicated 256 x 256 PNG resource for sharp rendering at every Windows scale factor.
+- the title-bar logo now uses a dedicated 256 x 256 PNG resource for sharp rendering at every Windows scale factor;
+- visual resources are limited to the PNG brand mark and the optimized JPEG background.
+- after a successful injection, DLL selection and repeated injection are locked to the active target PID until that process exits or the injector is restarted.
 
 ## [1.1.0] - 2026-10-06
 
 - replaced local SHA-256 references with an ECDSA-signed manifest;
 - embedded the public key and rejected unauthorized DLLs;
-- added embeddable native x64 helpers for a single-EXE release;
+- added embeddable native x64/x86 helpers for a single-EXE release;
+- added PowerShell building and optional Authenticode support.
 
 ## [1.0.0] - 2026-10-06
 
