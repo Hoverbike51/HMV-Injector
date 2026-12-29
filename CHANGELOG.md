@@ -2,11 +2,33 @@
 
 All notable changes to HoverMods Vault DLL Injector are documented here. This project follows semantic versioning.
 
+## [1.2.4]
+
+### Fixed
+
+- Rebuilt the minimize, maximize, restore, and close controls with vector icons, keyboard focus indicators, and accessible names.
+- Used standard Windows window commands and let the existing window chrome handle dragging and double-clicking the title bar.
+
+## [DLL - 1.3.1]
+
+- Updated RVA adresses
+
+
 ## [1.2.3] - 2026-12-18
 
 ### Changed
 
 - Updated the application version badge, assembly and Windows file version metadata, and HTTP user agent to 1.2.3.
+
+## [DLL - 1.3.0]
+
+- Initial reusable DLL → ABlock source synchronization system.
+- Native PE metadata, SHA-256, ABlock RVA-table and exact-signature extraction.
+- Fail-closed ambiguity handling with autonomous `.patchreq` generation.
+- Versioned unified-diff `.patch` format with hashes, path allow-list and preconditions.
+- Mandatory patch simulation, transactional backup, rollback and idempotent profile insertion.
+- Source validation, optional MSBuild compilation, reports, knowledge base and tests.
+
 
 ## [1.2.2] - 2026-10-16
 
@@ -46,6 +68,7 @@ All notable changes to HoverMods Vault DLL Injector are documented here. This pr
 ### Changed
 
 - **Select EXE** is locked while the target PID is active;
+- signing paths now use `B:\ChatGPT\HoverMods Vault`;
 - manifest entries are sorted and deduplicated deterministically;
 - source and release archives are now separated and cleaned;
 - the optional background is brighter and content panels use balanced translucency;
